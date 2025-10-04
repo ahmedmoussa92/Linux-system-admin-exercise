@@ -1,0 +1,23 @@
+2025/09/25 07:41:49 [notice] 2139#2139: using inherited sockets from "6;7;"
+2025/09/25 07:41:49 [emerg] 2139#2139: open() "/etc/nginx/nginx.conf" failed (2: No such file or directory)
+nginx: [emerg] open() "/etc/nginx/nginx.conf" failed (2: No such file or directory)
+2025/09/25 07:41:59 [emerg] 2235#2235: open() "/etc/nginx/nginx.conf" failed (2: No such file or directory)
+2025/09/25 08:34:51 [notice] 5805#5805: using inherited sockets from "6;7;"
+2025/09/25 08:36:31 [notice] 6459#6459: signal process started
+2025/09/25 08:36:36 [notice] 6488#6488: signal process started
+2025/09/25 08:36:40 [notice] 6491#6491: signal process started
+2025/09/25 08:37:06 [notice] 6530#6530: signal process started
+2025/09/25 08:37:43 [crit] 6531#6531: *33 SSL_do_handshake() failed (SSL: error:141CF06C:SSL routines:tls_parse_ctos_key_share:bad key share) while SSL handshaking, client: 207.154.197.113, server: 0.0.0.0:443
+2025/09/25 08:46:06 [crit] 6531#6531: *150 SSL_do_handshake() failed (SSL: error:141CF06C:SSL routines:tls_parse_ctos_key_share:bad key share) while SSL handshaking, client: 65.49.1.237, server: 0.0.0.0:443
+2025/09/25 08:50:30 [crit] 6531#6531: *168 SSL_do_handshake() failed (SSL: error:141CF06C:SSL routines:tls_parse_ctos_key_share:bad key share) while SSL handshaking, client: 34.96.47.106, server: 0.0.0.0:443
+2025/09/25 08:53:54 [crit] 6531#6531: *180 SSL_do_handshake() failed (SSL: error:141CF06C:SSL routines:tls_parse_ctos_key_share:bad key share) while SSL handshaking, client: 34.96.46.6, server: 0.0.0.0:443
+2025/09/25 08:56:08 [warn] 7009#7009: conflicting server name "serveurnginx.moussa-datascientest.cloud-ip.cc" on 0.0.0.0:80, ignored
+2025/09/25 08:59:20 [warn] 7347#7347: conflicting server name "serveurnginx.moussa-datascientest.cloud-ip.cc" on 0.0.0.0:80, ignored
+2025/09/25 08:59:20 [notice] 7347#7347: signal process started
+2025/09/25 09:03:35 [warn] 7517#7517: conflicting server name "serveurnginx.moussa-datascientest.cloud-ip.cc" on 0.0.0.0:80, ignored
+2025/09/25 09:03:36 [warn] 7531#7531: conflicting server name "serveurnginx.moussa-datascientest.cloud-ip.cc" on 0.0.0.0:80, ignored
+2025/09/25 09:03:36 [notice] 7531#7531: signal process started
+2025/09/25 09:03:43 [warn] 7559#7559: conflicting server name "serveurnginx.moussa-datascientest.cloud-ip.cc" on 0.0.0.0:80, ignored
+2025/09/25 09:03:43 [notice] 7559#7559: signal process started
+2025/09/25 09:03:46 [warn] 7573#7573: conflicting server name "serveurnginx.moussa-datascientest.cloud-ip.cc" on 0.0.0.0:80, ignored
+2025/09/25 09:03:46 [notice] 7573#7573: signal process started
